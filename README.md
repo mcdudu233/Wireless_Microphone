@@ -1,5 +1,7 @@
 # 无线领夹式麦克风 (Wireless Microphone)
 
+**简体中文** | [English](README_EN.md)
+
 <img width="1672" height="941" alt="cover" src="https://github.com/user-attachments/assets/326d9f95-49ee-4340-9ab0-56c62b9cce5d" />
 
 本项为开源无线领夹式麦克风的代码，完整开源项目见 [立创平台](https://oshwhub.com/dudu233/wireless-microphone) ，如果喜欢可以点个 **Star** 哦~
